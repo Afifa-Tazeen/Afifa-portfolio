@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Afifa Tazeen | Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #faf8ff;
+    color: #29213d;
+}
+
+header {
+    background: white;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 15px #ddd5ee;
+}
+
+.logo {
+    color: #8155c7;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+nav a {
+    text-decoration: none;
+    color: #45365e;
+    margin-left: 18px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #a16be5;
+}
+
+section {
+    padding: 75px 9%;
+}
+
+.home {
+    min-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(120deg,#eee5ff,#faf8ff,#fceafa);
+}
+
+.tag {
+    color: #8855c9;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.home h1 {
+    font-size: clamp(38px,6vw,65px);
+    margin: 15px 0;
+    color: #37234f;
+}
+
+.home h1 span {
+    color: #9564d6;
+}
+
+.home p {
+    max-width: 650px;
+    line-height: 1.9;
+    color: #665b75;
+}
+
+.btn {
+    display: inline-block;
+    background: #8759c5;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin: 20px 10px 0 0;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #56358a;
+    transform: translateY(-4px);
+}
+
+.outline {
+    background: transparent;
+    border: 2px solid #8759c5;
+    color: #8759c5;
+}
+
+h2 {
+    color: #55347c;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading p {
+    color: #887b98;
+}
+
+.about p {
+    line-height: 2;
+    color: #665b75;
+    text-align: justify;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #e8def3;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #d8c6ec;
+}
+
+.card h3 {
+    color: #8155c7;
+    margin-bottom: 12px;
+}
+
+.card p, .card li {
+    color: #71667e;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.card ul {
+    padding-left: 18px;
+}
+
+.light {
+    background: #f0eaff;
+}
+
+.skill {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 12px;
+    color: #7147aa;
+    font-weight: 500;
+    font-size: 14px;
+    text-align: center;
+    box-shadow: 0 3px 12px #e2d8f0;
+    transition: .3s;
+}
+
+.skill:hover {
+    background: #8759c5;
+    color: white;
+    transform: scale(1.05);
+}
+
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(130px,1fr));
+    gap: 15px;
+}
+
+footer {
+    background: #342447;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+footer a {
+    color: #d9baff;
+    text-decoration: none;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 11px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .home {
+        min-height: 75vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Afifa.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+    <div class="tag">HELLO, WELCOME TO MY WORLD ✨</div>
+    <h1>I'm <span>Afifa Tazeen</span></h1>
+    <h3>Computer Science Student | Data Science Enthusiast</h3>
+    <br>
+    <p>
+        Curiosity to Explore. Courage to Lead.
+        Innovation to Create.
+        Passionate about Artificial Intelligence,
+        Data Science, Research and creating
+        meaningful technological solutions.
+    </p>
+    <div>
+        <a href="#projects" class="btn">Explore My Work ↗</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <div class="heading">
+        <h2>About Me 💜</h2>
+        <p>A little introduction about who I am</p>
+    </div>
+    <p>
+        I'm Afifa Tazeen, a third-year B.Tech Computer Science
+        and Engineering (Data Science) student at Vaagdevi
+        College of Engineering, Warangal, Telangana.
+
+        I'm passionate about technology, Artificial Intelligence,
+        Machine Learning, Data Science and research.
+
+        Beyond academics, I actively participate in student
+        organizations, technical events, volunteering and
+        leadership activities. I enjoy coordinating teams,
+        developing innovative ideas, preparing technical
+        documentation and exploring opportunities that help
+        me grow personally and professionally.
+
+        I believe in continuous learning and turning curiosity
+        into meaningful innovation.
+    </p>
+</section>
+
+<!-- EDUCATION -->
+<section class="light" id="education">
+    <div class="heading">
+        <h2>My Education 🎓</h2>
+        <p>My academic journey so far</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>B.Tech – Data Science</h3>
+            <p>Vaagdevi College of Engineering</p>
+            <p>3rd Year | 5th Semester</p>
+            <p>CGPA: 8.35</p>
+        </div>
+        <div class="card">
+            <h3>Intermediate</h3>
+            <p>Class XII</p>
+            <p>Year: 2024</p>
+            <p>Percentage: 83%</p>
+        </div>
+        <div class="card">
+            <h3>Secondary School</h3>
+            <p>Class X</p>
+            <p>Year: 2022</p>
+            <p>GPA: 9.0</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="heading">
+        <h2>My Skills 💻</h2>
+        <p>Technologies and abilities I am developing</p>
+    </div>
+    <div class="skills">
+        <div class="skill">Java</div>
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Google Colab</div>
+        <div class="skill">VS Code</div>
+        <div class="skill">MS Excel</div>
+        <div class="skill">Research</div>
+        <div class="skill">Documentation</div>
+        <div class="skill">Presentation Design</div>
+        <div class="skill">Content Writing</div>
+        <div class="skill">Team Coordination</div>
+        <div class="skill">Leadership</div>
+        <div class="skill">Public Speaking</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Communication</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="light" id="projects">
+    <div class="heading">
+        <h2>My Projects 🚀</h2>
+        <p>Ideas, innovation and technical learning</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>01. Feed Guard AI</h3>
+            <p>Smart Food Management / AI</p>
+            <p>Contributed to research, idea development,
+            technical documentation and presentation.</p>
+            <p><b>Recognition:</b> Top 15 college-selected
+            teams for SIH 2026.</p>
+            <p><b>Team:</b> Six-member team.</p>
+        </div>
+
+        <div class="card">
+            <h3>02. Safe Tomorrow</h3>
+            <p>Artificial Intelligence / Machine Learning</p>
+            <p>Exploring emergency voice detection using
+            Artificial Neural Networks, Speech Recognition
+            and Natural Language Processing.</p>
+        </div>
+
+        <div class="card">
+            <h3>03. Thought Spire 2.0</h3>
+            <p>Innovation / Technical Project</p>
+            <p>Developed during the first year of B.Tech.</p>
+            <p><b>Achievement:</b> First Prize 🏆</p>
+        </div>
+
+        <div class="card">
+            <h3>04. RTRP – Food Sharing Portal</h3>
+            <p>Java-Based Software Development</p>
+            <p>A college software project developed using
+            Java, MySQL, HTML and CSS.</p>
+            <p><b>Role:</b> Team Leader</p>
+            <p><b>Achievement:</b> Second Prize 🥈</p>
+        </div>
+
+        <div class="card">
+            <h3>05. AeroGuard</h3>
+            <p>Software / Technical Innovation</p>
+            <p>A technical innovation project.
+            Detailed implementation and technologies
+            will be added soon.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+    <div class="heading">
+        <h2>Achievements & Recognition 🏆</h2>
+        <p>Little milestones that motivate me to grow</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>🥇 First Prize</h3>
+            <p>Thought Spire 2.0 – First year B.Tech project.</p>
+        </div>
+        <div class="card">
+            <h3>🥈 Second Prize</h3>
+            <p>RTRP Leftover Food Sharing Portal – Second year.</p>
+        </div>
+        <div class="card">
+            <h3>🚀 SIH 2026</h3>
+            <p>Among the Top 15 teams selected from college
+            for Smart India Hackathon participation.</p>
+        </div>
+        <div class="card">
+            <h3>🌟 Event Experience</h3>
+            <p>Coordinated 5+ college events and volunteered
+            in 15+ events.</p>
+        </div>
+    </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="light" id="leadership">
+    <div class="heading">
+        <h2>Leadership & Experience 🌷</h2>
+        <p>Taking responsibility, creating impact</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>IEEE VCE</h3>
+            <p><b>Main Student Branch Secretary</b></p>
+            <p>Student coordination, event planning,
+            documentation, meeting management and
+            communication.</p>
+        </div>
+        <div class="card">
+            <h3>SAC Esports Club</h3>
+            <p><b>Event & Operational Head</b></p>
+            <p>Managing activities, event operations
+            and team coordination.</p>
+        </div>
+        <div class="card">
+            <h3>NSS</h3>
+            <p><b>Student Coordinator</b></p>
+            <p>Student volunteering and institutional activities.</p>
+        </div>
+        <div class="card">
+            <h3>ISTE</h3>
+            <p><b>Student Coordinator</b></p>
+            <p>Student engagement and organizational activities.</p>
+        </div>
+    </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+    <div class="heading">
+        <h2>Events & Activities 🎤</h2>
+        <p>Learning, organizing and connecting</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>PES Day 2026</h3>
+            <p>IEEE PES event coordination and student activities.</p>
+        </div>
+        <div class="card">
+            <h3>WIE Congress Zonal Meet</h3>
+            <p>Meeting documentation and Minutes of Meetings.</p>
+        </div>
+        <div class="card">
+            <h3>AI Agent Bootcamp</h3>
+            <p>Exploring n8n and NVIDIA NIMs.</p>
+            <p>September 2026</p>
+        </div>
+        <div class="card">
+            <h3>N8N Workshop</h3>
+            <p>Technical workshop associated with
+            IEEE and CSE Data Science.</p>
+            <p>September 2026</p>
+        </div>
+    </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="light" id="research">
+    <div class="heading">
+        <h2>Research Interests 🔬</h2>
+        <p>Exploring technology beyond boundaries</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Intelligent systems and real-world AI applications.</p>
+        </div>
+        <div class="card">
+            <h3>Machine Learning</h3>
+            <p>Learning patterns and developing smart solutions.</p>
+        </div>
+        <div class="card">
+            <h3>Data Science</h3>
+            <p>Data analysis and meaningful insights.</p>
+        </div>
+        <div class="card">
+            <h3>Research Aspirations</h3>
+            <p>Interested in NLP, speech recognition,
+            human behaviour analysis and international
+            research opportunities.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+    <div class="heading">
+        <h2>Learning & Certifications 📚</h2>
+        <p>Always learning something new</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>Cisco</h3>
+            <p>Professional learning platform.</p>
+        </div>
+        <div class="card">
+            <h3>Simplilearn</h3>
+            <p>Online technical learning.</p>
+        </div>
+        <div class="card">
+            <h3>Infosys Springboard</h3>
+            <p>Continuous learning and skill development.</p>
+        </div>
+    </div>
+    <p style="text-align:center;margin-top:20px;color:#81738e;">
+        Specific course titles and certificate details
+        will be added as verified.
+    </p>
+</section>
+
+<!-- LANGUAGES -->
+<section class="light" id="languages">
+    <div class="heading">
+        <h2>Languages 🌍</h2>
+        <p>Connecting through communication</p>
+    </div>
+    <div class="skills">
+        <div class="skill">English</div>
+        <div class="skill">Hindi</div>
+        <div class="skill">Telugu</div>
+        <div class="skill">American Sign Language</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="heading">
+        <h2>Let's Connect! 💌</h2>
+        <p>Have an opportunity or an interesting idea?
+        Let's get in touch.</p>
+    </div>
+    <div class="cards">
+        <div class="card">
+            <h3>📧 Email</h3>
+            <p>afifamohammed444@gmail.com</p>
+            <a class="btn" href="mailto:afifamohammed444@gmail.com">
+                Send Email
+            </a>
+        </div>
+        <div class="card">
+            <h3>💼 LinkedIn</h3>
+            <p>Connect with me professionally.</p>
+            <a class="btn"
+            href="https://www.linkedin.com/in/afifa-tazeen-388a82398/"
+            target="_blank">Visit LinkedIn</a>
+        </div>
+        <div class="card">
+            <h3>💻 GitHub</h3>
+            <p>Explore my coding journey and projects.</p>
+            <a class="btn"
+            href="https://github.com/Afifa-Tazeen"
+            target="_blank">Visit GitHub</a>
+        </div>
+        <div class="card">
+            <h3>🌐 Existing Portfolio</h3>
+            <p>Explore my other portfolio website.</p>
+            <a class="btn" href="https://afifa-ashy.vercel.app/"
+            target="_blank">Visit Website</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <h2 style="color:white;">Afifa Tazeen 💜</h2>
+    <p>Curiosity to Explore. Courage to Lead.
+    Innovation to Create.</p>
+    <p>Made with ♡ by Afifa Tazeen</p>
+    <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
